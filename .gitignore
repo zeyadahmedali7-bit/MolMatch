@@ -1,0 +1,7 @@
+# Dataset is downloaded separately (see README) - files are too large for GitHub
+dataset/
+# Internal grading notes
+notes/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

@@ -1,0 +1,11 @@
+# Recorded Python: 3.10.19 (arm64)
+# Exact pins only where verified in saved notebook output.
+numpy==1.26.4
+torch==2.11.0
+torch-geometric==2.8.1
+pandas
+matplotlib
+seaborn
+scikit-learn
+rdkit
+ipykernel
