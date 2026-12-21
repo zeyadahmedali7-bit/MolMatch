@@ -1,4 +1,4 @@
-# Explainable Drug–Drug Interaction Prediction with Siamese GNNs
+# 💊 MolMatch: Explainable Drug–Drug Interaction Prediction with Siamese GNNs
 
 Predicts whether two drugs interact, using only their molecular structure. Each drug is
 turned into a molecular graph (atoms = nodes, bonds = edges) and passed through a shared
